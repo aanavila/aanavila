@@ -1,8 +1,8 @@
 # Ana Orozco
 
-## Aspiring Cybersecurity & IT Professional
+## Cybersecurity Student | IT Support & Networking | Web Development
 
-Currently pursuing a Bachelor's degree in Cybersecurity at ECPI University with hands-on experience in networking, troubleshooting, Cisco Packet Tracer labs, ERP systems, and web development.
+Currently pursuing a Bachelor’s degree in Cybersecurity at ECPI University with hands-on experience in networking, troubleshooting, Cisco Packet Tracer labs, IT systems, and web development.
 
 ---
 
@@ -27,31 +27,59 @@ Currently pursuing a Bachelor's degree in Cybersecurity at ECPI University with 
 ### NC Jersey Plugg Website
 Designed and deployed a responsive website using HTML, CSS, and JavaScript.
 
-Live Website:
+Live Website:  
 https://ncjerseyplugg.netlify.app/
 
-### Cisco Networking Labs
-Configured routers, switches, VLANs, DNS, DHCP, and IoT devices within Packet Tracer environments.
+Skills Used:
+- HTML
+- CSS
+- JavaScript
+- Responsive Web Design
 
-### IT Troubleshooting
-Experience troubleshooting connectivity, hardware, software, and configuration issues in educational and workplace environments.
+---
+
+### Cisco Networking Labs
+Completed networking labs using Cisco Packet Tracer involving:
+
+- Router & Switch Configuration
+- DHCP & DNS Configuration
+- VLAN Setup
+- Network Troubleshooting
+- IoT Device Configuration
+- Server Connectivity Testing
+
+---
+
+### IT Troubleshooting Projects
+Hands-on troubleshooting experience with:
+
+- Network connectivity issues
+- Hardware diagnostics
+- IP configuration
+- DNS resolution
+- Device setup and maintenance
+
+---
+
+## Certifications
+
+- CompTIA A+ (In Progress)
+- Cisco Packet Tracer Labs
+- ECPI Cybersecurity Program
 
 ---
 
 ## Education
 
-ECPI University  
+### ECPI University
 Bachelor’s Degree in Cybersecurity  
 Expected Graduation: 2028
 
 ---
 
-## Career Goals
-
-Seeking opportunities in IT Support, Help Desk, or Cybersecurity to continue developing technical and professional skills.
-
----
-
 ## Contact
+email-ana66146@icloud.com
+cell-3368254087
 
-Email: ana66146@icloud.com
+- GitHub: https://github.com/aanavila
+- Portfolio Website: https://ncjerseyplugg.netlify.app/
